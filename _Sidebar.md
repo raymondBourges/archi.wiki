@@ -3,6 +3,3 @@
 * [Back](Back)
 * [Stockage](Stockage)
 * [Middleware](Middleware)
-
-
-test
