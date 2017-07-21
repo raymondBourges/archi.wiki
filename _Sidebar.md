@@ -1,1 +1,1 @@
-[Front](Front.md)
+[Front](Front)
