@@ -55,4 +55,10 @@
     * Technique (log par ex.)  
 ## Services rendus par le Back
 ### Log
+* Quelle librairie de log ?
+* Quel mécanisme de centralisation des logs ?
 ### Monitoring
+* [Hystrix](https://github.com/Netflix/Hystrix) ?
+* [Metrics](metrics.dropwizard.io/) ?
+* [Zipkin](http://zipkin.io/) ?
+* Autres ?

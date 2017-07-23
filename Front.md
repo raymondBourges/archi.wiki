@@ -11,3 +11,6 @@
   * Ex Google :
 
 ![portailGoogle](https://github.com/PC-Scol/archi/blob/master/img/portailGoogle.png)
+* Tests :
+  * Que teste-t-on ?
+  * Comment ?

@@ -17,3 +17,7 @@
     * Proxy
     * Peut-être autorisation
     * Etc.
+* Docker
+  * Quel environnement pour les développeurs ?
+  * Sur quel(s) orchestrateur(s) testerons-nous le déploiement de la solution ?
+  * Faut-il packager de "facon simple" la solution pour les "petits" établissements ?
