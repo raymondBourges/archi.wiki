@@ -2,6 +2,8 @@
 * Angular
   * Dernière version au moment du démarrage du service
   * Utilisation de Angular cli pour uniformiser les pratiques
+  * Utilisation de TypeScript
+  * Client OIDC : [angular-auth-oidc-client](https://github.com/damienbod/angular-auth-oidc-client)
 * Possible aggrégation des fronts dans un "portail"
   * Ex MS :
 
