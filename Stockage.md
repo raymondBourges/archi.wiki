@@ -1,6 +1,8 @@
 # Stockage
 * SGBD la mojotité du temps
+  * PostgreSQL en cible
 * NoSQL sur besoins spécifiques
+  * Ex. : Une base orienté graphe pour l'offre de formation
 ## Questions
 * SGBD pour des micro-services
   * scalabilité ?

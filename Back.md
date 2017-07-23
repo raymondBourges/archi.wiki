@@ -22,3 +22,4 @@
 * Utilisation de [lombok](https://projectlombok.org/) pour faciliter le codage, la lisibilité du code, favoriser l'immutabilité, etc.
 * Utilisation de Sping data pour simplifier le codage des repositories
 * Service stateless. Les informations sur l'utilisateur sont lues à chaque requête dans le JWT.
+* Privilégier une approche par évènement pour éviter de trop coupler le code (ex: [Annotation-based Event Listeners](http://docs.spring.io/spring/docs/current/spring-framework-reference/htmlsingle/#context-functionality-events-annotation))
