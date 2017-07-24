@@ -16,7 +16,7 @@
   * [Fabio](https://github.com/fabiolb/fabio)
     * Lié à l'annuaire de services Consul
   * [Træfik](https://traefik.io/)
-  * (pascal) Routage des services REST par DNS (https://www.infoq.com/articles/rest-discovery-dns/)
+* (pascal) Routage des services REST par DNS (https://www.infoq.com/articles/rest-discovery-dns/)
 ### Annuaire de services
 * L'annuaire enregistre les services
 * Il détecte l'apparition et la disparition d'instances d'un service
