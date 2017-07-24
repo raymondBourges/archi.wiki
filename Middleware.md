@@ -9,13 +9,14 @@
 * Le Proxy doit répartir la charge entre les instances d'un même service
 * Il doit aussi détecter le non disponibilité d'une instance afin de ne plus diriger des requêtes vers un service indisponible
 * Il doit lui même être hautement disponible
-* Idéalement il doit se configurer automatiquent en découvrant lui-même les services (via l'annuaire de services ou un mécanisme interne)
+* Idéalement il doit se configurer automatiquement en découvrant lui-même les services (via l'annuaire de services ou un mécanisme interne)
 * Exemple de produits :
   * [HAProxy](http://www.haproxy.org/)
     * Quid de fonctionnalité de configuration automatique ?
   * [Fabio](https://github.com/fabiolb/fabio)
     * Lié à l'annuaire de services Consul
-  *  [Træfik](https://traefik.io/)
+  * [Træfik](https://traefik.io/)
+  * (pascal) Routage des services REST par DNS (https://www.infoq.com/articles/rest-discovery-dns/)
 ### Annuaire de services
 * L'annuaire enregistre les services
 * Il détecte l'apparition et la disparition d'instances d'un service
