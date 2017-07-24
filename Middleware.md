@@ -59,6 +59,6 @@
 * Quel mécanisme de centralisation des logs ?
 ### Monitoring
 * [Hystrix](https://github.com/Netflix/Hystrix) ?
-* [Metrics](metrics.dropwizard.io/) ?
+* [Metrics](http://metrics.dropwizard.io/) ?
 * [Zipkin](http://zipkin.io/) ?
 * Autres ?
