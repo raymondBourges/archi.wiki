@@ -36,3 +36,4 @@
 
 Note général :
   * (toulouse) Ne pas trop multiplier les outils (un pour swagger, un pour js, un pour java, ...)
+  * (toulouse) Outils d'analyse de code dans l'outils de dév. (chekstyle, formatter, pmd, findbug, ....)
