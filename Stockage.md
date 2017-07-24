@@ -13,3 +13,4 @@
     * Base de données N+1 restant compatible avec application N (toulouse, bof, bof si modification de structure et utilité)
   * Mise à jour de la base de données au start de l'application ? (toulouse, que faire si pb de mise à jour ? Est-ce que postgresql rollback les modif de structures ?)
     * Via [flywaydb](https://flywaydb.org/) ?
+  * (toulouse) Si une BDD par service alors plus de contraintes référentielles entre services. A voir si découpage par user/schema permet de les activer optionnellement ?
