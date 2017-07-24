@@ -1,10 +1,10 @@
 # Middleware
 ## Services externes
 ### Configuration
-* La configuration métier devrait être dans la base de données su service
-* La configation technique devrait restée minimale (ex. : Infos de connexion à la base de données)
+* La configuration métier devrait être dans la base de données du service (toulouse, comment surcharger la config pour une instance ?)
+* La configuration technique devrait restée minimale (ex. : Infos de connexion à la base de données)
 * Doit-on utiliser un service centralisant les configurations techniques ?
-  * Si oui, un produit comme [Spring Cloud Config Server](http://cloud.spring.io/spring-cloud-static/Dalston.SR1/#_spring_cloud_config_server) ?
+  * Si oui, un produit comme [Spring Cloud Config Server](http://cloud.spring.io/spring-cloud-static/Dalston.SR1/#_spring_cloud_config_server) ? (toulouse, cas de l'année universitaire en cours, cas des paramètres de connexion)
 ### Proxy
 * Le Proxy doit répartir la charge entre les instances d'un même service
 * Il doit aussi détecter le non disponibilité d'une instance afin de ne plus diriger des requêtes vers un service indisponible
@@ -38,6 +38,7 @@
 ### Serveur d‘autorisation
 * Malheureusement pas standardisé
 * Permettrait de décharger le code de chaque service des problématique de gestion des autorisations
+* (pascal) stockage de l'autorisation dans le jwt pour décharger le service d'autorisation
 * Exemple de produit : 
   * [Keycloak](http://www.keycloak.org/)
     * Open source
@@ -46,7 +47,7 @@
     * IHM pour les gestionnaires des droits
     * Possibilité d'utiliser l'API pour enregistrer les utilisateurs (à la première utilisation du service ?) avec un profil par défaut pour amorcer la pompe 
 ### Serveur de MQ
-* Pour la communication entre les services
+* Pour la communication entre les services (toulouse, plutôt non, A utiliser pour levée des événements (compte créé, compte modifié, diplôme créé, ...))
 * Questions :
   * Quel(s) moteur(s)
   * Quel(s) protocole(s)
