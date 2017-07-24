@@ -8,8 +8,8 @@
   * Généré depuis une description Open API
 * application
   * Pas de logique métier
-  * Juste orchestration des actions
-* domain
+  * Juste orchestration des actions (toulouse, à expliciter)
+* domain (toulouse, un domain = une fonctionnalité ?)
   * Objets métiers (annotés JPA)
   * Services pour la logique métier si celle-ci n'est pas portée directement par les objets métiers
 * domain.support
