@@ -19,7 +19,19 @@
     * Proxy
     * Peut-être autorisation
     * Etc.
-* Docker
-  * Quel environnement pour les développeurs ?
-  * Sur quel(s) orchestrateur(s) testerons-nous le déploiement de la solution ?
-  * Faut-il packager de "facon simple" la solution pour les "petits" établissements ?
+  * (toulouse) Utilité du multi-tenant ? (nombre d'établissements concernés)
+    * Désavantage : Ajout complexité dans l'appli (dev et test)
+    * Désavantage : Sécurité
+    * Désavantage : Arrêt d'un service/BDD (pour maintenance, monté de version) => arrêt chez plusieurs établissements
+    * Désavantage : Monté de version BDD. Établissement doivent être syncho.
+    * Avantage : Si séparation de données au sein d'un même établissement (Univ + DUT)
+    * Avantage : Si licence payante => moindre coût
+    * Avantage : Mutualisation des ressources
+    * Avantage : super-super-utilisateur peut avoir accès à tout
+* Docker (toulouse, forcément docker ?)
+  * Quel environnement pour les développeurs ? (toulouse, est-ce ça veut dire docker pour dév ?)
+  * Sur quel(s) orchestrateur(s) testerons-nous le déploiement de la solution ? (pascal, c'est quoi un orchestrateur ici ?)
+  * Faut-il packager de "façon simple" la solution pour les "petits" établissements ?
+
+Note général :
+  * (toulouse) Ne pas trop multiplier les outils (un pour swagger, un pour js, un pour java, ...)
