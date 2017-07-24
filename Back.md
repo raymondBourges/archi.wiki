@@ -28,4 +28,4 @@
 * Tests :
   * Que teste-t-on ? uniquement la couche domain ?
   * Avec quel taux de couverture minimum bloquant au build ? (toulouse, plutôt élevé,en fonction des couches ou des types objets (bean, repo, ...)
-  * On part sur [spock](http://spockframework.org/) ?
+  * On part sur [spock](http://spockframework.org/) ? (toulouse, où sont les exemples java ?) (pascal, aime bien Mockito et org.fest.assertions)
