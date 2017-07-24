@@ -5,6 +5,7 @@
   * Utilisation de TypeScript
   * Client OIDC : [angular-auth-oidc-client](https://github.com/damienbod/angular-auth-oidc-client)
 * Possible aggrégation des fronts dans un "portail"
+  * (toulouse) Granularité des services
   * Ex MS :
 
 ![portailMS](https://github.com/PC-Scol/archi/blob/master/img/portailMS.png)
