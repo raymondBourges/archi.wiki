@@ -2,6 +2,7 @@
 ## Vue générale
 ![archiBack](https://github.com/PC-Scol/archi/blob/master/img/archiBack.png)
 ## Descriptions
+* (toulouse) Franglais ?
 * controller
   * JAX-RS (plus standard que spring MVC)
   * Généré depuis une description Open API
