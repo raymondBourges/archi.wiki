@@ -15,6 +15,7 @@
   * Pour mieux comprendre la problématique : [Design patterns for multi-tenant SaaS applications](https://docs.microsoft.com/en-us/azure/sql-database/sql-database-design-patterns-multi-tenancy-saas-applications)
   * Cocktail ne sent pas trop la solution "Shared database-single"
   * On peut néanmoins investiguer sur une solution "Database-per-tenant" sachant que hibernate (par ex.) propose des solutions pour y répondre : [Multi-tenancy](https://docs.jboss.org/hibernate/orm/4.2/devguide/en-US/html/ch16.html)
+    * Un tuto de mise en oeuvre : [Separate Database Multi-tenancy using Spring Boot](http://jannatconsulting.com/blog/?p=41)
   * Certains services Middleware seront de base partagés dans le cadre d'un hébergement mutualisé
     * Auth
     * Proxy
