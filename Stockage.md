@@ -7,7 +7,9 @@
   * scalabilité ?
     * Doc postgreSQL : [Replication, Clustering, and Connection Pooling](https://wiki.postgresql.org/wiki/Replication,_Clustering,_and_Connection_Pooling)
   * compartimentation des données ?
-    * Chaque service à son stockage de données (Une base dédiée ou un schéma dans une base de données contenant n schémas de n services)
+    * Chaque service à son stockage de données (Une base dédiée ou un schéma dans une base de données contenant n
+schémas de n services).
+      Remarque Yves : si nous sommes en microservices et que l'on veut scaler un service plus qu'un autre car beaucoup plus de demande sur ce service (le fondement même des micro-services), si on met tous les schémas dans la même instance, on perd l'intérêt des microservices car on est obligés de scaler/dupliquer la base entière (ça c'est un postulat que je prends, peut-être je me trompe, peut-être peut-on scaler "juste" un schéma...). => Il faudrait autant de bases que de services. Dans cette hypothèse "autant de bases que de services", comment communique-t-on entre les bases ? Comment établi-t-on des contraintes relationnelles de type clé-étrangères entre les bases correspondant à chaque service ?
 * Mise à jour de la base de données
   * Idéalement il faudrait pouvoir mettre à jour la base de données sans interrompre l'application :
     * Base de données N+1 restant compatible avec application N (toulouse, bof, bof si modification de structure et utilité)
