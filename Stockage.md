@@ -1,5 +1,5 @@
 # Stockage
-* SGBD la mojotité du temps
+* SGBD la mojotité (majorité ?) du temps
   * PostgreSQL en cible.
     Démarrage sur PG9.6 ou PG10 ?
     * 1 version majeure /an. Chaque version majeure est  supportée 5 ans.
