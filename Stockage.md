@@ -4,13 +4,13 @@
     Démarrage sur PG9.6 ou PG10 ?
     * 1 version majeure /an. Chaque version majeure est  supportée 5 ans.
     * 9.6:
-      * avantages: version stable
-      * inconvénients: version
+      * avantages: version stable, sortie en Septembre 2016, supportée jusqu'en Septembre 2021
+      * inconvénients: ne sera pas la dernière version sortie au démarrage du POC
     * 10:
       * avantages:
+        * sortie envisagée en Septembre 2017, supportée alors jusqu'en Septembre 2022
         * ce sera la dernière version disponible au démarrage du POC (sortie prévue au 3ème trimestre 2017 => Septembre 2017 au plus tard)
-        * noyau 10 vraiment nouveau ? risque de devoir tout casser si on part sur 9.6 ? formation 9.6 inutile et obligation de repartir en formation 10 ?
-        * nouveautés PG10 intéressantes et potentiellement utilisables: requêtes parallèles
+        * inclue des nouveautés intéressantes. Parmi celles qui nous intéresse : requêtes parallèles, multiclustering (amélioration de la scalabilité et de la haute disponibilité), amélioration du partitionning
       * inconvénient : risque de sortie retardée de PG10 entrainant un retard du POC ?
 * NoSQL sur besoins spécifiques
   * Ex. : Une base orienté graphe pour l'offre de formation
