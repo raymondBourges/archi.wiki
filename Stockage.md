@@ -5,7 +5,9 @@
     * 1 version majeure /an. Chaque version majeure est  supportée 5 ans.
     * 9.6:
       * avantages: version stable, sortie en Septembre 2016, supportée jusqu'en Septembre 2021
-      * inconvénients: ne sera pas la dernière version sortie au démarrage du POC
+      * inconvénients:
+        * ne sera pas la dernière version sortie au démarrage du POC
+        * peut-on réellement parler de version stable ? Une version qui a 1 an peut-elle être qualifiée ainsi ?
     * 10:
       * avantages:
         * sortie envisagée en Septembre 2017, supportée alors jusqu'en Septembre 2022
