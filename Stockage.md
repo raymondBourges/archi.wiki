@@ -11,7 +11,10 @@
         * sortie envisagée en Septembre 2017, supportée alors jusqu'en Septembre 2022
         * ce sera la dernière version disponible au démarrage du POC (sortie prévue au 3ème trimestre 2017 => Septembre 2017 au plus tard)
         * inclue des nouveautés intéressantes. Parmi celles qui nous intéresse : requêtes parallèles, multiclustering (amélioration de la scalabilité et de la haute disponibilité), amélioration du partitionning
-      * inconvénient : risque de sortie retardée de PG10 entrainant un retard du POC ?
+      * inconvénient :
+        * risque de sortie retardée de PG10 entrainant un retard du POC ?
+        * manque de maturité de la 10 ? en cas de problèmes avérés et sans solution de contournement, un retour arrière sur le noyau 9.6 (et sur les versions majeures) est impossible en production ... mais nous ne sommes pas en production. De plus, 3 patchs mineurs sont diffusés tous les ans.
+
 * NoSQL sur besoins spécifiques
   * Ex. : Une base orienté graphe pour l'offre de formation
 * SGBD pour des micro-services
